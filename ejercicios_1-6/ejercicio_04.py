@@ -1,8 +1,0 @@
-# Dada una cadena, indicar si están todos sus caracteres en mayúsculas
-# (la cadena tiene caracteres alfanuméricos, numéricos y espacios).
-
-cadena_ori = input("Ingresá una cadena: ")
-
-cadena_may = cadena_ori.upper()
-
-print(cadena_ori == cadena_may)
