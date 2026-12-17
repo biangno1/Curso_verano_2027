@@ -8,3 +8,5 @@ if len(palabras) > 0:
     print("Primer palabra:", palabras[0])
 else:
     print("La cadena no tiene palabras")
+
+# Martu: Excelente!!
