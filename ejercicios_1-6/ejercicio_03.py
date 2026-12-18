@@ -10,3 +10,5 @@ if elemento in lista:
     print(lista[posicion:])
 else:
     print("El elemento no está en la lista")
+
+# Martu: Genial!!

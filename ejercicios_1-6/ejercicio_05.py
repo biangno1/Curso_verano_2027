@@ -16,3 +16,5 @@ for parte in partes:
     numeros.append(int(parte))
 
 print(numeros)  # [1, 2, 3, 4, 5]
+
+# Martu Bien!!! Aunque no es necesario convertir a enteros la lista... :)
