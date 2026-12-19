@@ -16,7 +16,9 @@ impares = cifrada[mitad:]
 original = ""
 for i in range(len(pares)):
     original = original + pares[i]
-    if i < len(impares):
+    if i < len(impares): # NOTE (Martu): Buena optimización para evitar un if adicional!!
         original = original + impares[i]
 
 print(original)
+
+# Martu: Genial!!

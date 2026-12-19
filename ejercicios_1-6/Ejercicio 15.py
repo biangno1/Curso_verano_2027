@@ -10,7 +10,7 @@
 mapa = {(0, 0): "libre", (1, 0): "obstaculo", (2, 0): "libre", (0, 1): "victima", (1, 1): "libre"}
 
 posicion = (0, 0)
-dx = 1
+dx = 2
 dy = 0
 
 destino = (posicion[0] + dx, posicion[1] + dy)
@@ -20,3 +20,5 @@ puede_ir = en_zona and mapa[destino] != "obstaculo"
 print("Destino:", destino)
 print("Está en la zona explorada:", en_zona)
 print("Puede desplazarse:", puede_ir)
+
+# Martu: Excelente!!

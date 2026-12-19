@@ -7,3 +7,5 @@ n = 3
 
 lista = lista[n:] + lista[:n]
 print(lista)
+
+# Martu: Muy bien!

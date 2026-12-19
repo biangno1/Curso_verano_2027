@@ -3,3 +3,5 @@
 numero = 18122022
 
 print(int(max(str(numero))))
+
+# Martu: Muy bien!

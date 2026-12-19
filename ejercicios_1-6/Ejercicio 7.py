@@ -7,3 +7,7 @@ if len(lista) > 1:
     lista.append(primero)
 
 print(lista)
+
+# Martu: Excelente!
+
+# TODO: ORDENAR LOS EJERCICIOS EN CARPETAS!!

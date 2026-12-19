@@ -18,3 +18,6 @@ if len(cadena) == 9:
         resultado = True
 
 print(resultado)
+
+# Martu: Muy bien! TODO: Te invito a que busques un poco acerca de los conjuntos y cómo podrían simplificar la 
+# condición final... :)

@@ -16,3 +16,5 @@ b = set(rescue)
 print("En total:", len(a | b))
 print("En ambas:", len(a & b))
 print("En una sola:", len(a ^ b))
+
+# Martu: Muy bien! TODO: Te invito a resolver este ejercicio usando bucles en lugar de conjuntos!

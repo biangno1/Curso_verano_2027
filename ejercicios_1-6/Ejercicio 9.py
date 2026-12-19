@@ -4,3 +4,5 @@ palabra = "robotica"
 
 if len(palabra) >= 6:
     print("Longitud válida")
+
+# Martu: Perfecto!
