@@ -11,10 +11,14 @@ cadena = "ABC123CBA"
 resultado = False
 
 if len(cadena) == 9:
-    inicio = cadena[:3]
+    primeras = cadena[0:3]
+    ultimas = cadena[6:9]
     centro = cadena[3:6]
-    final = cadena[6:]
-    if inicio == final[::-1] and centro[0] != centro[1] and centro[0] != centro[2] and centro[1] != centro[2]:
+
+    ultimas_al_reves = ultimas[::-1]
+    sin_repetidos = set(centro)
+
+    if primeras == ultimas_al_reves and len(sin_repetidos) == 3:
         resultado = True
 
 print(resultado)

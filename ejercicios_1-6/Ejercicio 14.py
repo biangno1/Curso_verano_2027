@@ -10,9 +10,24 @@
 soccer = ["Ana", "Juan", "Pedro", "Ana"]
 rescue = ["Pedro", "Lucía", "Ana", "Sofía"]
 
-a = set(soccer)
-b = set(rescue)
+distintos = []
 
-print("En total:", len(a | b))
-print("En ambas:", len(a & b))
-print("En una sola:", len(a ^ b))
+for nombre in soccer:
+    if nombre not in distintos:
+        distintos.append(nombre)
+
+for nombre in rescue:
+    if nombre not in distintos:
+        distintos.append(nombre)
+
+ambas = 0
+
+for nombre in distintos:
+    if nombre in soccer and nombre in rescue:
+        ambas = ambas + 1
+
+una_sola = len(distintos) - ambas
+
+print("En total:", len(distintos))
+print("En ambas:", ambas)
+print("En una sola:", una_sola)
