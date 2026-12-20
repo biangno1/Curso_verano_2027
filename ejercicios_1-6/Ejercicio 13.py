@@ -6,7 +6,7 @@
 # Ejemplo: "ABC123CBA" → True.
 # Ejemplo: "ABC121CBA" → False.
 
-cadena = "ABC123CBA"
+cadena = "ABC133CBA"
 
 resultado = False
 
@@ -22,3 +22,5 @@ if len(cadena) == 9:
         resultado = True
 
 print(resultado)
+
+# Martu: Excelente!!! :)

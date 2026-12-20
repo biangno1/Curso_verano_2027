@@ -8,7 +8,7 @@
 # Resultado: 5 en total, 2 en ambas y 3 en una sola.
 
 soccer = ["Ana", "Juan", "Pedro", "Ana"]
-rescue = ["Pedro", "Lucía", "Ana", "Sofía"]
+rescue = ["Pedro", "Lucía", "Sofía"]
 
 distintos = []
 
@@ -31,3 +31,6 @@ una_sola = len(distintos) - ambas
 print("En total:", len(distintos))
 print("En ambas:", ambas)
 print("En una sola:", una_sola)
+
+# Martu: Muy bien!! Anque el ejercicio también podría resolverse usando conjuntos, esta solución me gusta mucho!! Siento que te hace
+# entender mejor el paso a paso del problema.
