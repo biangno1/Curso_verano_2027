@@ -23,3 +23,6 @@ if 19 < frontal:
                 print("girar a la izquierda")
                 else:
                     print("girar a la derecha")
+
+# Martu: Rehacer. La librería random está mal escrita (ramdom), y la función randint también está mal escrita (randin). Además, la indentación de los 
+# bloques if/elif/else es incorrecta!

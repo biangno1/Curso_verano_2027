@@ -17,3 +17,6 @@ while 0 < 1:
             print("¡felicitaciones!
             intentos:", intentos)
 break
+
+# Martu: Rehacer. La librería random está mal escrita (ramdom). Además, la indentación de los bloques if/elif/else es incorrecta y el print 
+# final tiene errores de sintaxis.

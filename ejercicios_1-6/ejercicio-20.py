@@ -19,3 +19,6 @@ if a < b + c and b < a + c and c < a + b:
                         print("escaleno")
                         else:
                             print("no es un tirangulo valido")
+
+
+# Martu: Rehacer. La indentación de los bloques if/elif/else es incorrecta, lo que provoca errores de sintaxis... :)

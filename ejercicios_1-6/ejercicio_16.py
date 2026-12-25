@@ -8,3 +8,5 @@ diccionario 0 {}
 for palabra in lista:
     diccionrio[palabra] = len(palabra)
     print(diccionario)
+
+# Martu: Rehacer. La definición del diccionario tiene errores, y eso provoca que el código falle. La parte lógica está bien!!!
