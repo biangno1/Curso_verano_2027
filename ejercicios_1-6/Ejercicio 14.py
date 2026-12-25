@@ -8,9 +8,10 @@
 # Resultado: 5 en total, 2 en ambas y 3 en una sola.
 
 soccer = ["Ana", "Juan", "Pedro", "Ana"]
-rescue = ["Pedro", "Lucía", "Sofía"]
+rescue = ["Pedro", "Lucía", "Ana", "Sofía"]
 
 distintos = []
+
 
 for nombre in soccer:
     if nombre not in distintos:
@@ -32,5 +33,8 @@ print("En total:", len(distintos))
 print("En ambas:", ambas)
 print("En una sola:", una_sola)
 
-# Martu: Muy bien!! Anque el ejercicio también podría resolverse usando conjuntos, esta solución me gusta mucho!! Siento que te hace
-# entender mejor el paso a paso del problema.
+print("En total:", len(a | b))
+print("En ambas:", len(a & b))
+print("En una sola:", len(a ^ b))
+
+# Martu: Muy bien! TODO: Te invito a resolver este ejercicio usando bucles en lugar de conjuntos!
