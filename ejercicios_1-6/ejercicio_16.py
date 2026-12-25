@@ -4,7 +4,7 @@
 #sean la cantidad de letras.
 
 lista = ["robot", "robotdos", "sensor", "dupont"]
-diccionario 0 {}
+diccionario = {}
 for palabra in lista:
     diccionrio[palabra] = len(palabra)
     print(diccionario)

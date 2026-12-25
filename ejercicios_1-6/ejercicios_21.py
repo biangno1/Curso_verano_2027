@@ -6,23 +6,23 @@
 #(en empate, a la derecha)
 #un solo lado libre: girar hacia ese lado
 
-import ramdom
-frontal = ramdom.randin(1, 40)
-izquierdo = ramdom.randin(1, 40)
-derecho = ramdom.randin(1, 40)
+import random
+frontal = random.randint(1, 40)
+izquierdo = random.randint(1, 40)
+derecho = random.randint(1, 40)
 print(frontal, izquierdo, derecho)
-if 19 < frontal:
+if frontal >= 20:
     print("avanzar")
-    elif izquierdo < 20 and derecho < 20:
-        print("retroceder")
-        elif izquierdo >20:
-            print("girar a la derecha")
-            elif derecho < 20:
-                print("girar a la izquierda")
-                elif derecho < izquierdo:
-                print("girar a la izquierda")
-                else:
-                    print("girar a la derecha")
+elif izquierdo < 20 and derecho < 20:
+    print("retroceder")
+elif izquierdo < 20:
+    print("girar a la derecha")
+elif derecho < 20:
+    print("girar a la izquierda")
+elif izquierdo > derecho:
+    print("girar a la izquierda")
+else:
+    print("girar a la derecha")
 
 # Martu: Rehacer. La librería random está mal escrita (ramdom), y la función randint también está mal escrita (randin). Además, la indentación de los 
 # bloques if/elif/else es incorrecta!
