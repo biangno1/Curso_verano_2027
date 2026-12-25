@@ -6,17 +6,16 @@
 a = int(input("lado 1:"))
 b = int(input("lado 2:"))
 c = int(input("lado 3:"))
-if a > 0 and b > 0 and c > 0 and a < b+c
-and b < a+c and c < a+b:
+if a > 0 and b > 0 and c > 0 and a < b+c and b < a+c and c < a+b:
     if a == b and b == c:
             print("equilatero")
-        elif a == b:
+    elif a == b:
             print("isosceles")
-        elif b == c:
+    elif b == c:
             print("isosceles")
-        elif a == c:
+    elif a == c:
             print("isosceles")
-        else:
+    else:
             print("escaleno")
 else:
     print("no es un tirangulo valido")

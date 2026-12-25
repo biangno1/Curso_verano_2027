@@ -11,9 +11,9 @@ while True:
     intentos += 1
     if numero < intento:
         print("el secreto es menor")
-        elif numero > intento:
+    elif numero > intento:
             print("secreto es mayor")
-            else:
+    else:
             print("¡felicitaciones!")
             print("intentos:", "intentos")
             break
