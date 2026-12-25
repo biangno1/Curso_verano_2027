@@ -1,7 +1,7 @@
 #dado un numero entero positivo, repetir
 #si es par, dividirlo por 2;
 #si es impar, multiplicarlo por 3 y sumar 1
-#terminar al llegar a 1
+#terminar al llegar a 1.
 
 numero = int(input("numero positivo: "))
 operaciones = 0

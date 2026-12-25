@@ -1,7 +1,7 @@
 #el programa genera un numero secreto entre 1 y 100
 #el usuario debe adivinarlo. despues de cada intento
 #se indica si el secreto es mayor o menor. al acertar
-#se lo felicita y se imprime la cantidad de intentos.
+#se lo felicita y se imprime la cantidad de intentos..
 
 import random
 numero = random.randint(1,100)

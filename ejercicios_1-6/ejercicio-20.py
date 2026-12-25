@@ -1,7 +1,7 @@
 #dados tres lados, determinar si no forman un triangulo
 #valido, o si es equilatero, isoceles o escaleno
 #cada lado debe ser mayor que cero y menor que
-#la suma de los otros dos.
+#la suma de los otros dos
 
 a = int(input("lado 1:"))
 b = int(input("lado 2:"))

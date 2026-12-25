@@ -4,7 +4,7 @@
 #frente y ambos lados con obstaculo: retroceder.
 #ambos lados libres: girar al lado de mayor distancia
 #(en empate, a la derecha)
-#un solo lado libre: girar hacia ese lado
+#un solo lado libre: girar hacia ese lado.
 
 import random
 frontal = random.randint(1, 40)
