@@ -22,3 +22,6 @@ else:
 
 
 # Martu: Rehacer. La indentación de los bloques if/elif/else es incorrecta, lo que provoca errores de sintaxis... :)
+
+# Martu: Está bien hecho!! Podrías simplificar los elif de isósceles usando una sola condición con 'or', 
+# pero por lo demás está muy bien :)

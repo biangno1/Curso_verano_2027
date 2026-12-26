@@ -20,3 +20,5 @@ while numero != 1:
 print("operaciones:", operaciones)
 
 # Martu: Rehacer. Los errores de sintaxis (indentación) hacen que no se pueda ejecutar el código.
+
+# Martu: Genial!:)

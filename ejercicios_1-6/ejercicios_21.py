@@ -26,3 +26,5 @@ else:
 
 # Martu: Rehacer. La librería random está mal escrita (ramdom), y la función randint también está mal escrita (randin). Además, la indentación de los 
 # bloques if/elif/else es incorrecta!
+
+# Martu: Rehacer. El ejercicio pide que, el bloque de código que armaste correctamente, se ejecute 20 veces...

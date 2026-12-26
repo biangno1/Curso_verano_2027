@@ -14,3 +14,5 @@ print(diferencias)
 
 # Martu: Rehacer. El bucle for está recorriendo una lista vacía (diferencias), por eso al ejecutar el código, no se imprime nada
 # por pantalla...
+
+# Martu: Bien!!

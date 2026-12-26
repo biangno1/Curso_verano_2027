@@ -10,3 +10,5 @@ for palabra in lista:
     print(diccionario)
 
 # Martu: Rehacer. La definición del diccionario tiene errores, y eso provoca que el código falle. La parte lógica está bien!!!
+
+# Martu: Bien!

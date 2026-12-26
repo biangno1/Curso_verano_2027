@@ -20,3 +20,6 @@ while True:
 
 # Martu: Rehacer. La librería random está mal escrita (ramdom). Además, la indentación de los bloques if/elif/else es incorrecta y el print 
 # final tiene errores de sintaxis.
+
+# Martu: Está casi bien, solo falta corregir el print final para que muestre la variable intentos 
+# en lugar de la cadena "intentos". También, tené cuidado con la indentación!
