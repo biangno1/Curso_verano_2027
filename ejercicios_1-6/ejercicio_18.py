@@ -15,7 +15,9 @@ while True:
             print("secreto es mayor")
     else:
             print("¡felicitaciones!")
-            print("intentos:", "intentos")
+            print("intentos")
+            print(intentos)
+            print("intentos:", intentos)
             break
 
 # Martu: Rehacer. La librería random está mal escrita (ramdom). Además, la indentación de los bloques if/elif/else es incorrecta y el print 
