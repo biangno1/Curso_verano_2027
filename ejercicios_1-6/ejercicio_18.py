@@ -15,8 +15,6 @@ while True:
             print("secreto es mayor")
     else:
             print("¡felicitaciones!")
-            print("intentos")
-            print(intentos)
             print("intentos:", intentos)
             break
 
