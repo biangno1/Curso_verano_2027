@@ -6,4 +6,6 @@ def dividir_en_pares(cadena):
         pares.append(cadena[i:i+2])
     return pares
 
-print(dividir_en_pares("un ejemplo"))
+print(dividir_en_pares("uno ejemplo"))
+
+# Martu: Muy bien!!

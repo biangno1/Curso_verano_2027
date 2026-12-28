@@ -8,3 +8,4 @@ def segunda_aparicion(c1,c2):
     return segunda
 print(segunda_aparicion("abcabcabcabc", "abc"))
 
+# Martu: Impecable!! :)
