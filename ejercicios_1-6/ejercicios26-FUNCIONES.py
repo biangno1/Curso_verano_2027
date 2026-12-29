@@ -5,7 +5,7 @@ def cadena_invertida(cadena):
     for palabra in palabras:
         invertida = ""
 
-        for letra in palabra: 
+        for letra in palabra: #Gonzalo: está muy bien, pero lo podés hacer más fácil con slice!! 
             invertida = letra + invertida
 
         resultado.append(invertida)
@@ -14,5 +14,3 @@ def cadena_invertida(cadena):
 
 print(cadena_invertida("yanet hola"))
 
- # Martu: Rehacer. Al ingresar una cadena de más de una palabra, lo que debería suceder es que solo se invierta el orden de las 
- # letras dentro de la palabra, pero no el orden de las palabras en la cadena.
