@@ -1,9 +1,16 @@
 def cadena_invertida(cadena):
-    invertida = ""
+    palabras = cadena.split()
+    resultado = []
 
-    for letra in cadena:
-        invertida = letra + invertida
-    return invertida
+    for palabra in palabras:
+        invertida = ""
+
+        for letra in palabra: 
+            invertida = letra + invertida
+
+        resultado.append(invertida)
+
+    return " ".join(resultado)
 
 print(cadena_invertida("yanet hola"))
 
