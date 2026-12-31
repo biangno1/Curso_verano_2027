@@ -12,4 +12,5 @@ c1 = Circulo(5)
 
 print(c1.calcular_area())
 print(c1.calcular_perimetro())
-     
+
+# Martu: Excelente! Como tip, te recomiendo que importes la librería math y uses math.pi en lugar de 3.1416 para mayor precisión.
