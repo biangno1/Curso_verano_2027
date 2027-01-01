@@ -3,7 +3,7 @@ class RobotLucha:
         self.fuerza = fuerza
         self.vivo = True
 
-    def agregar_fuerza(self):
+    def agregar_fuerza(self, valor):
         self.fuerza += valor
 
         if self.fuerza > 10:

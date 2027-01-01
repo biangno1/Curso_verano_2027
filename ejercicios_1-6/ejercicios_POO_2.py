@@ -20,6 +20,9 @@ class Perro:
     def comer(self, cantidad):
           self.hambre -= cantidad
 
+          if self.hambre < 0:
+                self.hambre = 0
+
           if self.hambre == 0:
              print("ya no tengo hambre")
 
