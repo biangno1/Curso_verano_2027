@@ -28,3 +28,6 @@ print(r2.fuerza)
 print(r1.luchar(r2))
 print(r1.fuerza)
 print(r2.vivo)
+
+# Martu: Rehacer. El código ahora mismo da error, ya que le falta el parámetro 'valor' en el método agregar_fuerza. Una vez termines eso, 
+# como TODO podrías hacer que la fuerza se disminuya también cuando el robot pierde una lucha.
